@@ -1,0 +1,109 @@
+<html>
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=FC38Hc5A" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=txqj7nKC" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay":"on","unmuteOverlay":"hidden","showSwfDownload":true};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/ruffle/ruffle.js"></script>
+<script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("http://www.milter.org:80/milter_api/xxfi_header.html","20070814040051","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1187064051");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=p7PEIJWi" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+<title>xxfi_header</title></head>
+<body>
+<!--
+$Id: xxfi_header.html,v 1.10 2003/03/05 19:57:55 ca Exp $
+-->
+<h1>xxfi_header</h1>
+
+<table border="0" cellspacing="4" cellpadding="4">
+<!---------- Synopsis ----------->
+<tr><th valign="top" align="left" width="150">SYNOPSIS</th><td>
+<pre>
+#include &lt;libmilter/mfapi.h&gt;
+sfsistat (*xxfi_header)(
+	SMFICTX * ctx,
+	char * headerf,
+	char * headerv
+);
+</pre>
+Handle a message header.
+</td></tr>
+
+<!----------- Description ---------->
+<tr><th valign="top" align="left">DESCRIPTION</th><td>
+<table border="1" cellspacing="1" cellpadding="4">
+<tr align="left" valign="top">
+<th width="80">Called When</th>
+<td>xxfi_header is called zero or more times between xxfi_envrcpt and xxfi_eoh, once per message header.</td>
+</tr>
+<tr align="left" valign="top">
+<th>Default Behavior</th>
+<td>Do nothing; return SMFIS_CONTINUE.</td>
+</tr>
+</table>
+
+<!----------- Arguments ---------->
+<tr><th valign="top" align="left">ARGUMENTS</th><td>
+    <table border="1" cellspacing="0">
+    <tr bgcolor="#dddddd"><th>Argument</th><th>Description</th></tr>
+    <tr valign="top"><td>ctx</td>
+	<td>Opaque context structure.
+	</td></tr>
+    <tr valign="top"><td>headerf</td>
+	<td> Header field name.
+	</td></tr>
+    <tr valign="top"><td>headerv</td>
+	<td>Header field value.  The
+  content of the header may include folded white space (i.e. multiple
+  lines with following white space).  The trailing line terminator (CR/LF)
+  is removed.
+	</td></tr>
+    </table>
+</td></tr>
+
+<!----------- Notes ---------->
+<tr>
+<th valign="top" align="left">NOTES</th> 
+<td>
+<ul>
+<li>Later filters will see header changes/additions made by earlier ones.
+<li>For much more detail about header format, please see 
+RFC <a href="https://web.archive.org/web/20070814040051/http://www.rfc-editor.org/rfc/rfc822.html">822</a>
+</ul>
+</td>
+</tr>
+</table>
+
+<hr size="1">
+<font size="-1">
+Copyright (c) 2000, 2003 Sendmail, Inc. and its suppliers.
+All rights reserved.
+<br>
+By using this file, you agree to the terms and conditions set
+forth in the LICENSE.
+</font>
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 04:00:51 Aug 14, 2007 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 01:22:21 Sep 30, 2025.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 1.844
+  exclusion.robots: 0.031
+  exclusion.robots.policy: 0.02
+  esindex: 0.013
+  cdx.remote: 8.015
+  LoadShardBlock: 101.18 (3)
+  PetaboxLoader3.datanode: 81.293 (4)
+  PetaboxLoader3.resolve: 91.422 (3)
+  load_resource: 84.684
+-->

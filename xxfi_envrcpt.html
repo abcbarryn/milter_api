@@ -1,0 +1,129 @@
+<html>
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=FC38Hc5A" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=txqj7nKC" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay":"on","unmuteOverlay":"hidden","showSwfDownload":true};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/ruffle/ruffle.js"></script>
+<script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("http://www.milter.org:80/milter_api/xxfi_envrcpt.html","20070813231644","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1187047004");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=p7PEIJWi" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+<title>xxfi_envrcpt</title></head>
+<body>
+<!--
+$Id: xxfi_envrcpt.html,v 1.11 2003/12/30 00:19:42 gshapiro Exp $
+-->
+<h1>xxfi_envrcpt</h1>
+
+<table border="0" cellspacing="4" cellpadding="4">
+<!---------- Synopsis ----------->
+<tr><th valign="top" align="left" width="150">SYNOPSIS</th><td>
+<pre>
+#include &lt;libmilter/mfapi.h&gt;
+sfsistat (*xxfi_envrcpt)(
+	SMFICTX * ctx,
+	char ** argv
+);
+</pre>
+Handle the envelope RCPT command.
+</td></tr>
+
+<!----------- Description ---------->
+<tr><th valign="top" align="left">DESCRIPTION</th><td>
+<table border="1" cellspacing="1" cellpadding="4">
+<tr align="left" valign="top">
+<th width="80">Called When</th>
+<td>xxfi_envrcpt is called once per recipient, hence one or more times per message, immediately after xxfi_envfrom.</td>
+</tr>
+<tr align="left" valign="top">
+<th>Default Behavior</th>
+<td>Do nothing; return SMFIS_CONTINUE.</td>
+</tr>
+</table>
+
+<!----------- Arguments ---------->
+<tr><th valign="top" align="left">ARGUMENTS</th><td>
+    <table border="1" cellspacing="0">
+    <tr bgcolor="#dddddd"><th>Argument</th><th>Description</th></tr>
+    <tr valign="top"><td>ctx</td>
+	<td>Opaque context structure.
+	</td></tr>
+    <tr valign="top"><td>argv</td>
+	<td>Null-terminated SMTP command arguments;
+		argv[0] is guaranteed to be the recipient address.
+		Later arguments are the ESMTP arguments.
+	</td></tr>
+    </table>
+</td></tr>
+
+<!----------- Return values ---------->
+<tr>
+<th valign="top" align="left">SPECIAL RETURN VALUES</th>
+<td><table border="1" cellspacing="0">
+  <tr bgcolor="#dddddd"><th>Return value</th><th>Description</th></tr>
+  <tr valign="top">
+     <td>SMFIS_TEMPFAIL</td>
+     <td>Temporarily fail for this particular recipient; further recipients 
+     may still be sent.  <a href="xxfi_abort.html">xxfi_abort</a> is not called.
+     </td>
+  </tr>
+  <tr valign="top">
+     <td>SMFIS_REJECT</td>
+     <td>Reject this particular recipient; further recipients may still be sent.
+     <a href="xxfi_abort.html">xxfi_abort</a> is not called.
+     </td>
+  </tr>
+  <tr valign="top">
+     <td>SMFIS_DISCARD</td>
+     <td>Accept and discard the message.  <a href="xxfi_abort.html">xxfi_abort</a> will be called.
+     </td>
+  </tr>
+  <tr valign="top">
+     <td>SMFIS_ACCEPT</td>
+     <td>Accept recipient.  <a href="xxfi_abort.html">xxfi_abort</a> will not be called.
+     </td>
+   </tr>
+</table>
+</tr>
+
+<!----------- Notes ---------->
+<tr>
+<th valign="top" align="left">NOTES</th> 
+<td>For more details on ESTMP responses, please see RFC
+<a href="https://web.archive.org/web/20070813231644/http://www.rfc-editor.org/rfc/rfc1869.txt">1869</a>.</td>
+</tr>
+</table>
+
+<hr size="1">
+<font size="-1">
+Copyright (c) 2000, 2003 Sendmail, Inc. and its suppliers.
+All rights reserved.
+<br>
+By using this file, you agree to the terms and conditions set
+forth in the LICENSE.
+</font>
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 23:16:44 Aug 13, 2007 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 01:21:56 Sep 30, 2025.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.879
+  exclusion.robots: 0.065
+  exclusion.robots.policy: 0.047
+  esindex: 0.014
+  cdx.remote: 48.418
+  LoadShardBlock: 56.417 (3)
+  PetaboxLoader3.datanode: 54.56 (4)
+  PetaboxLoader3.resolve: 44.111 (2)
+  load_resource: 64.821
+-->
